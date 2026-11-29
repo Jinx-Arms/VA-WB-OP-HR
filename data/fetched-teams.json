@@ -473,16 +473,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-fkey",
-          "name": "FKEY",
-          "realName": "Ke Chen",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-delb",
           "name": "deLb",
           "realName": "Delbert Tanoto",
@@ -4091,5 +4081,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-11-28T03:38:14.339Z"
+  "fetchedAt": "2026-11-29T02:44:24.635Z"
 }
