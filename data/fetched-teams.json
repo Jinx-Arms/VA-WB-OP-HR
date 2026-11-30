@@ -854,16 +854,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-billyo",
-          "name": "Billyo",
-          "realName": "Li Xinyu (李新宇)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-sword9",
           "name": "sword9",
           "realName": "Li Wei (李卫)",
@@ -3317,16 +3307,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-woohyun",
-          "name": "WoohyuN",
-          "realName": "Moon Woo-hyun (문우현)",
-          "country": "kr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-xross",
           "name": "Xross",
           "realName": "Jeonghwan (정환)",
@@ -3360,6 +3340,16 @@
           "id": "p-ivy",
           "name": "Ivy",
           "realName": "Park Sung-hyeon (박성현)",
+          "country": "kr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-woohyun",
+          "name": "WoohyuN",
+          "realName": "Moon Woo-hyun (문우현)",
           "country": "kr",
           "role": "",
           "joined": "",
@@ -4081,5 +4071,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-11-29T02:44:24.635Z"
+  "fetchedAt": "2026-11-30T03:02:04.771Z"
 }
