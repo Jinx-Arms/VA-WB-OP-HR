@@ -25,16 +25,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-zjc",
-          "name": "zjc",
-          "realName": "Zhang Juncheng (张峻程)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-hibari",
           "name": "Hibari",
           "realName": "Jin Xingyu (金星宇)",
@@ -650,6 +640,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-fayde",
+          "name": "Fayde",
+          "realName": "Chong Hoc Wah",
+          "country": "my",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-septem7",
           "name": "Septem7",
           "realName": "Liu Zhening (刘哲宁)",
@@ -751,16 +751,6 @@
           "name": "steady",
           "realName": "Dmitry Prutkov",
           "country": "ru",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-fayde",
-          "name": "Fayde",
-          "realName": "Chong Hoc Wah",
-          "country": "my",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -1393,9 +1383,39 @@
           "source": "vlr"
         },
         {
+          "id": "p-erde",
+          "name": "erde",
+          "realName": "Roberto Lobos",
+          "country": "cl",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-lukxo",
+          "name": "lukxo",
+          "realName": "Lucca Travaioli",
+          "country": "br",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-onur",
           "name": "Onur",
           "realName": "Rodrigo Dalmagro",
+          "country": "ar",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-jhein",
+          "name": "Jhein",
+          "realName": "Cristian Camaño",
           "country": "ar",
           "role": "",
           "joined": "",
@@ -3416,7 +3436,7 @@
         {
           "id": "p-xons",
           "name": "XoNs",
-          "realName": "",
+          "realName": "Kang Min-seung (강민승)",
           "country": "kr",
           "role": "",
           "joined": "",
@@ -3682,9 +3702,79 @@
       "vlrId": "278",
       "roster": [
         {
-          "id": "p-ssees",
-          "name": "SSeeS",
-          "realName": "Tomonori Okimura",
+          "id": "p-minty",
+          "name": "Minty",
+          "realName": "Daiki Kato",
+          "country": "jp",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-popogachi",
+          "name": "popogachi",
+          "realName": "Souta Morita",
+          "country": "jp",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-suggest",
+          "name": "Suggest",
+          "realName": "Seo Jae-young (서재영)",
+          "country": "kr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-lakia",
+          "name": "Lakia",
+          "realName": "Kim Jong-min (김종민)",
+          "country": "kr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-gyen",
+          "name": "gyen",
+          "realName": "Koki Nakamura",
+          "country": "jp",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-enza",
+          "name": "Enza",
+          "realName": "",
+          "country": "jp",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-novady",
+          "name": "Novady",
+          "realName": "",
+          "country": "jp",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-mocchan",
+          "name": "Mocchan",
+          "realName": "",
           "country": "jp",
           "role": "",
           "joined": "",
@@ -4071,5 +4161,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-11-30T03:02:04.771Z"
+  "fetchedAt": "2026-12-01T10:18:08.760Z"
 }
