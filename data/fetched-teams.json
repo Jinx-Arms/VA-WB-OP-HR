@@ -269,6 +269,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-itopata",
+          "name": "Itopata",
+          "realName": "Dimitar Staev",
+          "country": "unknown",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-yaoxie",
           "name": "YaoXie",
           "realName": "Zhang Jihang (張繼航)",
@@ -309,6 +319,16 @@
           "id": "p-life",
           "name": "Life",
           "realName": "Qu Donghao (瞿东豪)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-aaaay",
+          "name": "AAAAY",
+          "realName": "Zhang Yang (张杨)",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -687,16 +707,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-lysoar",
-          "name": "Lysoar",
-          "realName": "Liang Youhao (梁优好)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-zmjjkk",
           "name": "ZmjjKK",
           "realName": "Zheng Yongkang (郑永康)",
@@ -788,16 +798,6 @@
           "name": "splash",
           "realName": "Moses Christophe Jonathan",
           "country": "id",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-erv",
-          "name": "Erv",
-          "realName": "Shen Zhiwei",
-          "country": "cn",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -3963,9 +3963,29 @@
       "vlrId": "4050",
       "roster": [
         {
+          "id": "p-leviathan",
+          "name": "Leviathan",
+          "realName": "Thanyathon Nakmee",
+          "country": "th",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-killua",
           "name": "Killua",
           "realName": "Tanate Teerasawad",
+          "country": "th",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-jitboys",
+          "name": "JitBoyS",
+          "realName": "Jittana Nokngam",
           "country": "th",
           "role": "",
           "joined": "",
@@ -3983,20 +4003,20 @@
           "source": "vlr"
         },
         {
-          "id": "p-leviathan",
-          "name": "Leviathan",
-          "realName": "Thanyathon Nakmee",
-          "country": "th",
+          "id": "p-kr1stal",
+          "name": "Kr1stal",
+          "realName": "Savva Fedorov",
+          "country": "ru",
           "role": "",
           "joined": "",
           "formerTeams": [],
           "source": "vlr"
         },
         {
-          "id": "p-jitboys",
-          "name": "JitBoyS",
-          "realName": "Jittana Nokngam",
-          "country": "th",
+          "id": "p-ara",
+          "name": "ara",
+          "realName": "Hanceriuc Eduard-George",
+          "country": "unknown",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -4161,5 +4181,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-02T17:06:23.727Z"
+  "fetchedAt": "2026-12-03T21:15:46.714Z"
 }
