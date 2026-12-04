@@ -2835,16 +2835,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-wackie",
-          "name": "wackie",
-          "realName": "Rikardo Birjukov",
-          "country": "unknown",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-hehnal",
           "name": "Hehnal",
           "realName": "Alexandra Hehn",
@@ -4181,5 +4171,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-03T21:15:46.714Z"
+  "fetchedAt": "2026-12-04T10:53:12.106Z"
 }
