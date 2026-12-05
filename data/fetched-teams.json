@@ -1326,16 +1326,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-frod",
-          "name": "fRoD",
-          "realName": "Daniel Montaner",
-          "country": "us",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-happy",
           "name": "Happy",
           "realName": "Vincent Schopenhauer",
@@ -1430,6 +1420,16 @@
       "vlrId": "11058",
       "roster": [
         {
+          "id": "p-kingg",
+          "name": "kiNgg",
+          "realName": "Francisco Aravena",
+          "country": "cl",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-trent",
           "name": "trent",
           "realName": "Trent Cairns",
@@ -1444,6 +1444,26 @@
           "name": "leaf",
           "realName": "Nathan Orf",
           "country": "us",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-sato",
+          "name": "Sato",
+          "realName": "Eduardo Kenzo Nagahama Sato",
+          "country": "br",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-hyunmin",
+          "name": "HYUNMIN",
+          "realName": "Song Hyun-min (송현민)",
+          "country": "kr",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -1497,10 +1517,50 @@
       "vlrId": "6961",
       "roster": [
         {
+          "id": "p-artzin",
+          "name": "artzin",
+          "realName": "Arthur Araujo",
+          "country": "br",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-basic",
+          "name": "basic",
+          "realName": "Luis Henrique Ferlin Tessaro",
+          "country": "br",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-davih",
           "name": "DaviH",
           "realName": "David Cruz",
           "country": "pt",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-cortezia",
+          "name": "cortezia",
+          "realName": "Gabriel Cortez",
+          "country": "br",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-tkzin",
+          "name": "tkzin",
+          "realName": "Enzo Zimiani",
+          "country": "br",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -2240,6 +2300,26 @@
           "name": "CoJo",
           "realName": "Colin Johnson",
           "country": "us",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-ange1",
+          "name": "ANGE1",
+          "realName": "Kyrylo Karasov",
+          "country": "ua",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-shadow",
+          "name": "ShadoW",
+          "realName": "Tobias Flodström",
+          "country": "se",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -4171,5 +4251,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-04T10:53:12.106Z"
+  "fetchedAt": "2026-12-05T03:13:05.124Z"
 }
