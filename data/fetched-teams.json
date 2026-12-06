@@ -189,29 +189,9 @@
           "source": "vlr"
         },
         {
-          "id": "p-yilai",
-          "name": "yilai",
-          "realName": "Gu Yiming (顾依铭)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-knight",
           "name": "Knight",
           "realName": "Liu Yuxiang (刘宇翔)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-bud",
-          "name": "bud",
-          "realName": "Yang Renyu (杨韧余)",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -229,9 +209,9 @@
           "source": "vlr"
         },
         {
-          "id": "p-ft",
-          "name": "FT",
-          "realName": "Yan Shuaibo (闫帅博)",
+          "id": "p-alvinboy",
+          "name": "alvinboy",
+          "realName": "Alvin Hong",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -239,9 +219,29 @@
           "source": "vlr"
         },
         {
-          "id": "p-alvinboy",
-          "name": "alvinboy",
-          "realName": "Alvin Hong",
+          "id": "p-yilai",
+          "name": "yilai",
+          "realName": "Gu Yiming (顾依铭)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-bud",
+          "name": "bud",
+          "realName": "Yang Renyu (杨韧余)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-ft",
+          "name": "FT",
+          "realName": "Yan Shuaibo (闫帅博)",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -336,16 +336,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-verse",
-          "name": "Verse",
-          "realName": "Zhou Zijun (周子钧)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-spiritz1",
           "name": "SpiritZ1",
           "realName": "Lin Dingyu (林定宇)",
@@ -359,6 +349,16 @@
           "id": "p-lucas",
           "name": "lucas",
           "realName": "Yunkun Lu (路昀昆)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-verse",
+          "name": "Verse",
+          "realName": "Zhou Zijun (周子钧)",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -696,6 +696,16 @@
       "name": "XLG Esports",
       "vlrId": "13581",
       "roster": [
+        {
+          "id": "p-d4v41",
+          "name": "d4v41",
+          "realName": "Khalish Rusyaidee",
+          "country": "my",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
         {
           "id": "p-sharks",
           "name": "Sharks",
@@ -1252,6 +1262,16 @@
           "id": "p-skuba",
           "name": "skuba",
           "realName": "Logan Jenkins",
+          "country": "us",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-zekken",
+          "name": "zekken",
+          "realName": "Zachary Patrone",
           "country": "us",
           "role": "",
           "joined": "",
@@ -4251,5 +4271,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-05T03:13:05.124Z"
+  "fetchedAt": "2026-12-06T02:52:12.217Z"
 }
