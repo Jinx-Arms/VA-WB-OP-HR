@@ -209,8 +209,8 @@
           "source": "vlr"
         },
         {
-          "id": "p-alvinboy",
-          "name": "alvinboy",
+          "id": "p-alvin",
+          "name": "alvin",
           "realName": "Alvin Hong",
           "country": "cn",
           "role": "",
@@ -1273,16 +1273,6 @@
           "name": "zekken",
           "realName": "Zachary Patrone",
           "country": "us",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-ry",
-          "name": "Ry",
-          "realName": "Zachary Parr",
-          "country": "co",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -4271,5 +4261,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-06T02:52:12.217Z"
+  "fetchedAt": "2026-12-07T02:57:42.791Z"
 }
