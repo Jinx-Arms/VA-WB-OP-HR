@@ -630,16 +630,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-iamgrq",
-          "name": "iamgrq",
-          "realName": "Gao Ruiqi (高锐琦)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-aaron0",
           "name": "AaRon0",
           "realName": "Xu Maoxiao (徐茂蕭)",
@@ -3213,16 +3203,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-xiesta",
-          "name": "Xiesta",
-          "realName": "Jung Si-hwan (정시환)",
-          "country": "kr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-karon",
           "name": "Karon",
           "realName": "Kim Won-tae (김원태)",
@@ -3256,6 +3236,16 @@
           "id": "p-mako",
           "name": "MaKo",
           "realName": "Kim Myeong-gwan (김명관)",
+          "country": "kr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-xiesta",
+          "name": "Xiesta",
+          "realName": "Jung Si-hwan (정시환)",
           "country": "kr",
           "role": "",
           "joined": "",
@@ -3504,6 +3494,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-winter",
+          "name": "winter",
+          "realName": "Jeon Hyeon-wu (전현우)",
+          "country": "kr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-flicker",
           "name": "Flicker",
           "realName": "Kim Tae-hee (김태희)",
@@ -3692,16 +3692,6 @@
           "name": "Jemkin",
           "realName": "Maksim Batorov",
           "country": "ru",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-kushy",
-          "name": "Kushy",
-          "realName": "Bryan Carlos Setiawan",
-          "country": "id",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -4261,5 +4251,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-07T02:57:42.791Z"
+  "fetchedAt": "2026-12-08T07:21:53.406Z"
 }
