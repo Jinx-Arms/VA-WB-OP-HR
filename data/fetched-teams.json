@@ -3708,6 +3708,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-faded",
+          "name": "Faded",
+          "realName": "Daniel Hwang",
+          "country": "us",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-jomengz",
           "name": "Jomengz",
           "realName": "Jonathan Hoo",
@@ -4111,6 +4121,16 @@
           "joined": "",
           "formerTeams": [],
           "source": "vlr"
+        },
+        {
+          "id": "p-alecks",
+          "name": "Alecks",
+          "realName": "Alessandro Vasta",
+          "country": "it",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
         }
       ],
       "matches": []
@@ -4251,5 +4271,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-08T07:21:53.406Z"
+  "fetchedAt": "2026-12-09T06:16:58.957Z"
 }
