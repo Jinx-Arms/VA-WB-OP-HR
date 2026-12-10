@@ -2952,16 +2952,6 @@
       "vlrId": "3478",
       "roster": [
         {
-          "id": "p-envex",
-          "name": "envex",
-          "realName": "",
-          "country": "tr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-vdekjenn",
           "name": "VdekJeNN",
           "realName": "Furkan Hacışerifoğlu",
@@ -4271,5 +4261,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-09T06:16:58.957Z"
+  "fetchedAt": "2026-12-10T10:04:14.045Z"
 }
