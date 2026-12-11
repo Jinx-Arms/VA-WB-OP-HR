@@ -672,7 +672,7 @@
         {
           "id": "p-master",
           "name": "Master",
-          "realName": "Cheng Zihan (程子晗)",
+          "realName": "Cheng Zihan (程子���)",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -3000,6 +3000,16 @@
           "joined": "",
           "formerTeams": [],
           "source": "vlr"
+        },
+        {
+          "id": "p-uveys094",
+          "name": "uveyS094",
+          "realName": "Üveys Selimoğlu",
+          "country": "tr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
         }
       ],
       "matches": []
@@ -3688,6 +3698,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-autumn",
+          "name": "Autumn",
+          "realName": "Kale Dunne",
+          "country": "au",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-seasonz",
           "name": "SeasoNz",
           "realName": "Joe Lai",
@@ -4261,5 +4281,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-10T10:04:14.045Z"
+  "fetchedAt": "2026-12-11T11:15:23.750Z"
 }
