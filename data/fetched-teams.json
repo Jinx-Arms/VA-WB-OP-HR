@@ -672,7 +672,7 @@
         {
           "id": "p-master",
           "name": "Master",
-          "realName": "Cheng Zihan (程子���)",
+          "realName": "Cheng Zihan (程子晗)",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -4281,5 +4281,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-11T11:15:23.750Z"
+  "fetchedAt": "2026-12-12T11:35:51.554Z"
 }
