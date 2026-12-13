@@ -3708,6 +3708,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-xavi8k",
+          "name": "xavi8k",
+          "realName": "Xavier Juan",
+          "country": "ph",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-seasonz",
           "name": "SeasoNz",
           "realName": "Joe Lai",
@@ -3721,6 +3731,16 @@
           "id": "p-faded",
           "name": "Faded",
           "realName": "Daniel Hwang",
+          "country": "us",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-pho",
+          "name": "pho",
+          "realName": "Mike Panza",
           "country": "us",
           "role": "",
           "joined": "",
@@ -4281,5 +4301,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-12T11:35:51.554Z"
+  "fetchedAt": "2026-12-13T09:21:49.662Z"
 }
