@@ -2992,6 +2992,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-badrex",
+          "name": "BadreX",
+          "realName": "Emirhan Muzıroğlu",
+          "country": "tr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-pedro7",
           "name": "pedro7",
           "realName": "Yusuf Akkuş",
@@ -4301,5 +4311,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-14T09:45:28.769Z"
+  "fetchedAt": "2026-12-15T15:50:41.123Z"
 }
