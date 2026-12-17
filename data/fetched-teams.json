@@ -737,16 +737,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-noman",
-          "name": "NoMan",
-          "realName": "James Man",
-          "country": "unknown",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-arty",
           "name": "Arty",
           "realName": "Yang Zhe (杨喆)",
@@ -2420,10 +2410,10 @@
       "vlrId": "474",
       "roster": [
         {
-          "id": "p-kamo",
-          "name": "kamo",
-          "realName": "Kamil Frąckowiak",
-          "country": "pl",
+          "id": "p-nats",
+          "name": "nAts",
+          "realName": "Ayaz Akhmetshin",
+          "country": "ru",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -2440,10 +2430,30 @@
           "source": "vlr"
         },
         {
-          "id": "p-nats",
-          "name": "nAts",
-          "realName": "Ayaz Akhmetshin",
-          "country": "ru",
+          "id": "p-kicks",
+          "name": "Kicks",
+          "realName": "Kimmie Laasner",
+          "country": "unknown",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-kachoww",
+          "name": "Kachoww",
+          "realName": "Samet Arıcı",
+          "country": "tr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-kamo",
+          "name": "kamo",
+          "realName": "Kamil Frąckowiak",
+          "country": "pl",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -4311,5 +4321,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-16T09:40:57.980Z"
+  "fetchedAt": "2026-12-17T01:58:42.969Z"
 }
