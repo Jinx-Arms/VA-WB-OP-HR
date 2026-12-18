@@ -757,6 +757,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-century",
+          "name": "Century",
+          "realName": "Liu Shiji (刘世纪)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-coffin0",
           "name": "Coffin0",
           "realName": "Tao Yumeng (陶禹萌)",
@@ -2149,6 +2159,16 @@
       "vlrId": "1001",
       "roster": [
         {
+          "id": "p-chloric",
+          "name": "chloric",
+          "realName": "Caide Heaton",
+          "country": "us",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-riens",
           "name": "RieNs",
           "realName": "Enes Ecirli",
@@ -2163,6 +2183,26 @@
           "name": "benjyfishy",
           "realName": "Benjamin David Fish",
           "country": "gb",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-jamelinho213",
+          "name": "Jamelinho213",
+          "realName": "Ryad Bentot",
+          "country": "fr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-hiro",
+          "name": "hiro",
+          "realName": "Emirhan Kat",
+          "country": "tr",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -4321,5 +4361,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-17T01:58:42.969Z"
+  "fetchedAt": "2026-12-18T01:04:56.343Z"
 }
