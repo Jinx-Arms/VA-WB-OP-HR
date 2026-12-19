@@ -697,16 +697,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-sharks",
-          "name": "Sharks",
-          "realName": "Qiu Ge (邱戈)",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-zmjjkk",
           "name": "ZmjjKK",
           "realName": "Zheng Yongkang (郑永康)",
@@ -1300,16 +1290,6 @@
           "name": "Mazino",
           "realName": "Roberto Rivas",
           "country": "cl",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-verno",
-          "name": "Verno",
-          "realName": "Andrew Maust",
-          "country": "us",
           "role": "",
           "joined": "",
           "formerTeams": [],
@@ -4361,5 +4341,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-18T01:04:56.343Z"
+  "fetchedAt": "2026-12-19T00:58:47.325Z"
 }
