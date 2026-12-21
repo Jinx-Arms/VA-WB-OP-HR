@@ -784,6 +784,16 @@
           "source": "vlr"
         },
         {
+          "id": "p-sharks",
+          "name": "Sharks",
+          "realName": "Qiu Ge (邱戈)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-splash",
           "name": "splash",
           "realName": "Moses Christophe Jonathan",
@@ -1927,6 +1937,56 @@
       "name": "KRÜ",
       "vlrId": "2355",
       "roster": [
+        {
+          "id": "p-darker",
+          "name": "Darker",
+          "realName": "Sebastián Castro Cicuamia",
+          "country": "co",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-shyy",
+          "name": "Shyy",
+          "realName": "Fabian Usnayo",
+          "country": "cl",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-david",
+          "name": "david",
+          "realName": "David Olivares",
+          "country": "cl",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-raised",
+          "name": "raised",
+          "realName": "Paulo Victor Carvalho",
+          "country": "br",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-beng",
+          "name": "benG",
+          "realName": "Benjamin Hidalgo",
+          "country": "cl",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
         {
           "id": "p-less",
           "name": "Less",
@@ -4341,5 +4401,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-20T00:14:21.055Z"
+  "fetchedAt": "2026-12-21T00:51:08.456Z"
 }
