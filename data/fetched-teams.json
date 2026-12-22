@@ -5,6 +5,36 @@
       "vlrId": "1120",
       "roster": [
         {
+          "id": "p-yosemite",
+          "name": "yosemite",
+          "realName": "Wang Lei (王磊)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-iamgrq",
+          "name": "iamgrq",
+          "realName": "Gao Ruiqi (高锐琦)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-rossy",
+          "name": "Rossy",
+          "realName": "Daniel Abedrabbo",
+          "country": "us",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
           "id": "p-jieni7",
           "name": "Jieni7",
           "realName": "Zhang Juntai (张君泰)",
@@ -4401,5 +4431,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-21T00:51:08.456Z"
+  "fetchedAt": "2026-12-22T02:57:46.171Z"
 }
