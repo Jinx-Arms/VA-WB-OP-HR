@@ -424,16 +424,6 @@
           "joined": "",
           "formerTeams": [],
           "source": "vlr"
-        },
-        {
-          "id": "p-alti",
-          "name": "Alti",
-          "realName": "",
-          "country": "cn",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
         }
       ],
       "matches": []
@@ -974,6 +964,16 @@
           "id": "p-24k",
           "name": "24K",
           "realName": "Shao Yubo (邵玉波)",
+          "country": "cn",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-o0o0o",
+          "name": "o0o0o",
+          "realName": "Ye Xiaodong (叶晓东)",
           "country": "cn",
           "role": "",
           "joined": "",
@@ -4431,5 +4431,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-25T01:59:08.941Z"
+  "fetchedAt": "2026-12-26T01:55:19.840Z"
 }
