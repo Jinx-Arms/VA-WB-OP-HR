@@ -3634,46 +3634,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-flicker",
-          "name": "Flicker",
-          "realName": "Kim Tae-hee (김태희)",
-          "country": "kr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-xons",
-          "name": "XoNs",
-          "realName": "Kang Min-seung (강민승)",
-          "country": "kr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-apex",
-          "name": "apeX",
-          "realName": "Lee Chan-min (이찬민)",
-          "country": "kr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
-          "id": "p-ngen",
-          "name": "NGen",
-          "realName": "Lee Jae-hong (이재홍)",
-          "country": "kr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-glow",
           "name": "glow",
           "realName": "Kim Min-soo (김민수)",
@@ -4431,5 +4391,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2026-12-31T02:02:38.321Z"
+  "fetchedAt": "2027-01-01T02:19:26.546Z"
 }
