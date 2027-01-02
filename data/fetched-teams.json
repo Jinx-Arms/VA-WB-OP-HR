@@ -2851,16 +2851,6 @@
           "source": "vlr"
         },
         {
-          "id": "p-ros",
-          "name": "Rosé",
-          "realName": "Eren Erzan",
-          "country": "tr",
-          "role": "",
-          "joined": "",
-          "formerTeams": [],
-          "source": "vlr"
-        },
-        {
           "id": "p-crewen",
           "name": "Crewen",
           "realName": "Ali Eren Sargin",
@@ -2874,6 +2864,16 @@
           "id": "p-loversrock",
           "name": "lovers rock",
           "realName": "Umut Pekdoğan",
+          "country": "tr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-ros",
+          "name": "Rosé",
+          "realName": "Eren Erzan",
           "country": "tr",
           "role": "",
           "joined": "",
@@ -3627,6 +3627,16 @@
           "id": "p-winter",
           "name": "winter",
           "realName": "Jeon Hyeon-wu (전현우)",
+          "country": "kr",
+          "role": "",
+          "joined": "",
+          "formerTeams": [],
+          "source": "vlr"
+        },
+        {
+          "id": "p-oonzmlp",
+          "name": "oonzmlp",
+          "realName": "Shin Sang-beom (신상범)",
           "country": "kr",
           "role": "",
           "joined": "",
@@ -4391,5 +4401,5 @@
     }
   },
   "errors": [],
-  "fetchedAt": "2027-01-01T02:19:26.546Z"
+  "fetchedAt": "2027-01-02T02:20:06.722Z"
 }
